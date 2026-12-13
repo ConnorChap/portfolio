@@ -1,0 +1,44 @@
+:root {
+    --font-color: #1e1b2d;
+    --text-font: "Cabin", sans-serif;
+}
+
+.message {
+    text-align: center;
+    font-family: var(--text-font);
+    font-size: 150%;
+    font-weight: normal;
+    color: var(--font-color);
+    padding: 1.75em 0.75em;
+    margin: 0 auto;
+}
+
+.col-container {
+    column-count: 1;
+    margin: 1em;
+}
+
+.col-container a {
+    display: block;
+}
+
+@media (min-width: 900px) {
+    .col-container {
+        column-count: 2;
+    }
+}
+
+@media (min-width: 1200px) {
+    .col-container {
+        column-count: 3;
+    }
+}
+
+.col-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 1rem;
+    border: 3px var(--font-color) solid;
+    color: black;
+}

@@ -1,0 +1,143 @@
+:root {
+    --nav-color: #bab7d1;
+    --font-color: #1e1b2d;
+    --background-color: #e4e0fd;
+    --header-font: "Raleway", sans-serif;
+    --text-font: "Cabin", sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--text-font);
+}
+
+.wrapper {
+    width: 100%;
+}
+
+body,
+.wrapper {
+    background-color: var(--background-color);
+    background-attachment: fixed;
+}
+
+@media (min-width: 900px) {
+    .wrapper {
+        display: flex;
+        width: 100%;
+        min-height: 100vh;
+        background-color: var(--background-color);
+    }
+}
+
+.logo {
+    padding: 5px;
+    display: block;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--nav-color);
+    top: 0;
+    position: sticky;
+    font-family: var(--header-font);
+    border-right: none;
+    border-bottom: 2px var(--font-color) solid;
+}
+
+#nav-bar-list {
+    text-decoration: none;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    top: 100%;
+    background-color: var(--nav-color);
+    justify-content: space-around;
+    position: absolute;
+    left: 0;
+    border-bottom: 2px var(--font-color) solid;
+}
+
+#nav-bar-list.open {
+    display: flex;
+}
+
+#nav-bar-list li {
+    font-size: x-large;
+}
+
+.menu {
+    font-size: 5em;
+    color: var(--font-color);
+    background: none;
+    border: none;
+    padding: 5px 20px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.menu img {
+    display: block;
+}
+
+.menu:hover {
+    background-color: var(--background-color);
+}
+
+#nav-bar-list a {
+    display: block;
+    text-decoration: none;
+    padding: 10px 16px;
+    color: var(--font-color);
+}
+
+.current {
+    border-bottom: 5px var(--background-color) solid;
+}
+
+
+@media (min-width: 900px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: var(--nav-color);
+        height: 100vh;
+        top: 0;
+        border-bottom: none;
+        border-right: 2px var(--font-color) solid;
+    }
+
+    #nav-bar-list {
+        text-decoration: none;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex: auto;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        position: static;
+    }
+
+    #nav-bar-list li {
+        display: block;
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+    }
+
+    .current {
+        border-bottom: none;
+        border-left: 5px var(--background-color) solid;
+    }
+
+    .menu {
+        display: none;
+    }
+}

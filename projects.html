@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Portfolio | Connor Chapman</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Cabin:ital,wght@0,400..700;1,400..700&family=Fugaz+One&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="wrapper">
+        <nav>
+            <a href="./index.html">
+                <img class="logo" src="img/cc-logo.png" alt="Connor's logo">
+            </a>
+
+            <ul id="nav-bar-list">
+                <li class="current"><a href="./projects.html">Projects</a></li>
+                <li><a href="./photos.html">Photography</a></li>
+                <li><a href="./resume.html">Resume</a></li>
+            </ul>
+
+            <button class="menu" onclick="showNav()"><img src="./img/menu.svg" alt="menu"></button>
+        </nav>
+
+        <main>
+            <h1 class="message">
+                These are the memorable projects from which I've learned the most.
+            </h1>
+            <div class="col-container">
+                <div class="block">
+                    <div class="block-body">
+                        <h2>Pie Storm</h2>
+                        <p>
+                            Pie Storm is a weather monitoring application using a Raspberry Pi.
+                            Using Firebase, the application is able to monitor the pressure, humidity,
+                            and temperature in any location using a BME280 sensor, and deliver these values in real
+                            time.
+                        </p>
+                        <ul class="tags">
+                            <li>JavaScript</li>
+                            <li>Python</li>
+                            <li>Firebase</li>
+                            <li>IoT</li>
+                            <li>D3.js</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://github.com/ConnorChap/PieStorm">View Project</a>
+                            <a href="https://d3js.org/">D3 Data Visualization</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <div class="block-body">
+                        <img src="img/predictions-2026.jpg" alt="Heat map of taxi revenue predictions">
+                        <h2>Smart Cab</h2>
+                        <p>
+                            An end-to-end PySpark pipeline for processing large scale taxi trip records,
+                            enriching trips with geospatial zone boundaries and time based features,
+                            and predicting taxi revenue across locations in New York.
+                        </p>
+                        <ul class="tags">
+                            <li>Distributed Systems</li>
+                            <li>Big Data</li>
+                            <li>GIS</li>
+                            <li>PySpark</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://github.com/Zguida/SmartCab">View Project</a>
+                            <a href="https://github.com/Zguida/SmartCab/blob/master/SmartCab_ProjectReport.pdf">Project
+                                Report</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <div class="block-body">
+                        <h2>Flight Forcast</h2>
+                        <p>
+                            Flight Forecast is a system that can be utilized to predict delayed-arriving flights.
+                            Using machine learning, Flight Forecast will take past flight information and relay to
+                            consumers
+                            a prediction of whether their flight's arrival will be delayed.
+                        </p>
+                        <ul class="tags">
+                            <li>Full-stack</li>
+                            <li>Docker</li>
+                            <li>Machine Learning</li>
+                            <li>System Analysis</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://github.com/ConnorChap/flight-forecast">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <div class="block-body">
+                        <img src="img/circle-back.jpg" alt="Circle Back video game home screen">
+                        <h2>Circle Back</h2>
+                        <p>
+                            A surreal horror game set in corporate life.
+                            Blending early 2000s office nostalgia with an oppressive atmosphere of dread,
+                            this game critiques modern capitalist work culture while immersing players in a world that
+                            is both familiar and deeply unsettling.
+                            Developed with Unity.
+                        </p>
+                        <ul class="tags">
+                            <li>Game Design</li>
+                            <li>Unity</li>
+                            <li>C#</li>
+                        </ul>
+                        <div class="links">
+                            <a href="https://github.com/NuiLab/FA462_Circle_Back">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/mobile-nav.js"></script>
+</body>
+
+</html>

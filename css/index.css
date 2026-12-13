@@ -1,0 +1,46 @@
+:root {
+    --nav-color: #bab7d1;
+    --font-color: #1e1b2d;
+    --background-color: #e4e0fd;
+    --name-color: #3F1159;
+    --text-font: "Neuton", "Raleway", sans-serif;
+}
+
+main {
+    font-family: var(--text-font);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.message {
+    margin: 1.5em;
+    padding-bottom: 1em;
+}
+
+.message h1 {
+    font-size: 3em;
+    margin-top: 0;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.emphsise {
+    color: var(--name-color);
+}
+
+.message-sub {
+    font-size: 2em;
+    line-height: 150%;
+}
+
+
+@media (min-width: 900px) {
+    .message {
+        margin: 3em;
+    }
+
+    .message h1 {
+        font-size: 4.25em;
+    }
+}

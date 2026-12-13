@@ -1,0 +1,81 @@
+:root {
+    --font-color: #1e1b2d;
+    --text-font: "Cabin", sans-serif;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.message {
+    text-align: center;
+    font-family: var(--text-font);
+    font-size: 150%;
+    font-weight: normal;
+    color: var(--font-color);
+    padding: 1.75em 0.75em;
+    margin: 0 auto;
+}
+
+.col-container {
+    column-count: 1;
+    column-gap: 1.5em;
+    margin: 1em;
+}
+
+@media (min-width: 1200px) {
+    .col-container {
+        column-count: 2;
+    }
+}
+
+.block {
+    display: flex;
+    flex-direction: column;
+    border: 3px var(--font-color) solid;
+    border-radius: 12px;
+    break-inside: avoid;
+    margin-bottom: 1.5em;
+}
+
+.block img {
+    width: 100%;
+    border: 1px var(--font-color) solid;
+    color: black;
+    border-radius: 12px;
+}
+
+.block-body {
+    padding: 1em;
+    font-size: 1.5em;
+}
+
+.block-body h2 {
+    padding-top: 0;
+    margin-top: 0;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2em;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tags li {
+    font-size: 0.75em;
+    padding: 0.2em 0.6em;
+    border: 1px var(--font-color) solid;
+    border-radius: 12px;
+}
+
+.links {
+    margin-top: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
